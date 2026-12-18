@@ -1,4 +1,5 @@
 import {
+  CarFront,
   ChevronLeft,
   ChevronRight,
   FileText,
@@ -8,7 +9,7 @@ import {
   RotateCcw,
 } from 'lucide-react';
 
-export function TopBar({ index, total, label = 'OPENING SEQUENCE' }) {
+export function TopBar({ index, total, label = 'OPENING SEQUENCE', onGallery }) {
   return (
     <header className="topbar">
       <div className="brand">
@@ -17,6 +18,17 @@ export function TopBar({ index, total, label = 'OPENING SEQUENCE' }) {
         <span className="brand-rule" aria-hidden="true" />
         <span className="brand-sub">TOYOTA × ELECTROCHEMISTRY</span>
       </div>
+      <button
+        type="button"
+        className="topbar-gallery"
+        onClick={onGallery}
+        title="Galeri mobil asli — BEV, HEV, PHEV, FCEV (C)"
+        aria-haspopup="dialog"
+      >
+        <CarFront size="1.15em" strokeWidth={1.7} aria-hidden="true" />
+        <span>Galeri Mobil</span>
+        <span className="topbar-gallery-count">{total}</span>
+      </button>
       <div className="topbar-meta">
         <span className="topbar-label">{label}</span>
         <span className="topbar-count">

@@ -5,6 +5,7 @@ import { usePrefersReducedMotion } from './hooks/usePrefersReducedMotion.js';
 import { BottomBar, EdgeNav, TopBar } from './components/Chrome.jsx';
 import { Overview } from './components/Overview.jsx';
 import { NotesDrawer } from './components/NotesDrawer.jsx';
+import { CarGallery } from './components/CarGallery.jsx';
 import { Slide01 } from './components/slides/Slide01.jsx';
 import { Slide02 } from './components/slides/Slide02.jsx';
 import { Slide03 } from './components/slides/Slide03.jsx';
@@ -40,6 +41,7 @@ export default function App() {
   const [replayToken, setReplayToken] = useState(0);
   const [overviewOpen, setOverviewOpen] = useState(false);
   const [notesOpen, setNotesOpen] = useState(false);
+  const [galleryOpen, setGalleryOpen] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [transitioning, setTransitioning] = useState(false);
 
@@ -117,6 +119,12 @@ export default function App() {
     setReplayToken((value) => value + 1);
   }, []);
 
+  const openGallery = useCallback(() => {
+    setOverviewOpen(false);
+    setNotesOpen(false);
+    setGalleryOpen(true);
+  }, []);
+
   const toggleFullscreen = useCallback(async () => {
     try {
       if (!document.fullscreenElement) {
@@ -150,7 +158,10 @@ export default function App() {
         target?.isContentEditable;
 
       if (key === 'Escape') {
-        if (overviewOpen) {
+        if (galleryOpen) {
+          event.preventDefault();
+          setGalleryOpen(false);
+        } else if (overviewOpen) {
           event.preventDefault();
           setOverviewOpen(false);
         } else if (notesOpen) {
@@ -161,6 +172,14 @@ export default function App() {
       }
 
       if (event.ctrlKey || event.metaKey || event.altKey) return;
+      if (galleryOpen) {
+        if (key === 'c' || key === 'C') {
+          event.preventDefault();
+          setGalleryOpen(false);
+        }
+        return;
+      }
+
       if (overviewOpen) {
         if (key === 'o' || key === 'O') {
           event.preventDefault();
@@ -203,6 +222,12 @@ export default function App() {
         return;
       }
 
+      if (key === 'c' || key === 'C') {
+        event.preventDefault();
+        openGallery();
+        return;
+      }
+
       if (key === 'o' || key === 'O') {
         event.preventDefault();
         setOverviewOpen((value) => !value);
@@ -229,7 +254,7 @@ export default function App() {
 
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [goTo, notesOpen, overviewOpen, replay, toggleFullscreen, total]);
+  }, [galleryOpen, goTo, notesOpen, openGallery, overviewOpen, replay, toggleFullscreen, total]);
 
   const handleOverviewSelect = (target) => {
     setOverviewOpen(false);
@@ -253,6 +278,7 @@ export default function App() {
             index={index}
             total={total}
             label={index < OPENING_COUNT ? 'OPENING SEQUENCE' : 'MEMAHAMI ELEKTROKIMIA'}
+            onGallery={openGallery}
           />
 
           <EdgeNav
@@ -289,6 +315,8 @@ export default function App() {
               onClose={() => setOverviewOpen(false)}
             />
           )}
+
+          {galleryOpen && <CarGallery onClose={() => setGalleryOpen(false)} />}
 
           <div className="wipe" ref={wipeRef} aria-hidden="true">
             <span className="wipe-label" ref={wipeLabelRef} />

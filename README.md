@@ -37,6 +37,7 @@ npm run preview
 | Slide pertama / terakhir | `Home` / `End` |
 | Ikhtisar slide | `O` |
 | Narasi presenter | `N` |
+| Galeri mobil asli | Klik `GALERI MOBIL` di top bar atau `C` |
 | Putar ulang slide | `R` |
 | Layar penuh | `F` |
 | Tutup panel / dialog | `Esc` |
@@ -76,12 +77,13 @@ Skrip lengkap untuk 12 slide tersedia di [`skrip-presentasi.md`](skrip-presentas
   - Slide 8 — slider tegangan elektrolisis 1,23–2,2 V dengan readout efisiensi voltase.
   - Slide 9 — toggle jalur hidrogen vs baterai dengan chart rantai konversi.
   - Slide 11 — pemilih use case dengan rekomendasi, alasan, dan catatan.
+- **Galeri mobil asli — bisa dibuka dari slide mana pun**: tombol `GALERI MOBIL` di top bar (atau tombol `C`) membuka overlay berisi 12 kendaraan produksi nyata — 7 BEV, 2 HEV, 1 PHEV, dan 2 FCEV — dengan filter kategori. Foto asli (bukan render 3D) berasal dari Wikimedia Commons, disimpan lokal di `public/cars/`, dan tiap kartu mencantumkan fotografer, lisensi, serta tautan sumber. Galeri hanya muncul saat diklik; `Esc`, `C`, atau klik latar menutupnya tanpa mengubah slide.
 - **GSAP** untuk koreografi entrance dan transisi wipe antar-slide.
 - **Mode presentasi**: bingkai 16:9 terkunci, layar penuh, tanpa scroll halaman, indikator progres, tombol sebelumnya/berikutnya.
 - **Ikhtisar 12 slide** (grid 6×2) dan **panel narasi presenter** dengan skrip presentasi lengkap, narasi singkat, catatan ilmiah, dan sumber per slide.
 - **Reduced motion**: `prefers-reduced-motion: reduce` melewati transisi/animasi, menampilkan keadaan final, dan menonaktifkan auto-play slide 4.
 - **Fallback WebGL**: jika WebGL tidak tersedia atau context hilang, konten DOM tetap lengkap dan setiap scene menampilkan ringkasan visual statis.
-- **Low-power / presentasi offline**: font di-bundle lewat `@fontsource`; tidak ada aset gambar eksternal.
+- **Low-power / presentasi offline**: font di-bundle lewat `@fontsource` dan seluruh foto galeri mobil disimpan lokal di `public/cars/`; tidak ada permintaan aset ke server luar saat presentasi.
 
 ## Akurasi ilmiah
 
@@ -108,16 +110,20 @@ beyond-gasoline/
 ├─ package.json
 ├─ skrip-presentasi.md            # skrip lengkap 12 slide untuk pembicara
 ├─ vite.config.js
+├─ public/
+│  └─ cars/                       # 12 foto mobil asli (Wikimedia Commons)
 └─ src/
    ├─ main.jsx
    ├─ App.jsx                     # shell presentasi, navigasi, transisi, dialog
    ├─ styles.css                  # sistem visual 16:9 berbasis container query
    ├─ data/slides.js              # narasi, catatan, sumber
    ├─ data/scripts.js             # skrip presentasi lengkap per slide
+   ├─ data/cars.js                # data 12 mobil asli + atribusi foto
    ├─ hooks/usePrefersReducedMotion.js
    └─ components/
       ├─ Chrome.jsx               # top bar, progress, kontrol
       ├─ Overview.jsx             # ikhtisar 12 slide
+      ├─ CarGallery.jsx           # galeri foto mobil asli + filter BEV/HEV/PHEV/FCEV
       ├─ NotesDrawer.jsx          # narasi + skrip presenter
       ├─ slides/Slide01..12.jsx   # konten + timeline GSAP per slide
       └─ scenes/
@@ -134,7 +140,12 @@ beyond-gasoline/
 
 ## Aset & provenance
 
-- Model mobil, stasiun pengisian daya, pabrik, baterai, tangki hidrogen, fuel cell stack, molekul, dan diagram dibuat secara prosedural dengan Three.js di dalam kode ini. Tidak ada model atau gambar berlisensi pihak ketiga yang dipakai.
+- Model mobil 3D, stasiun pengisian daya, pabrik, baterai, tangki hidrogen, fuel cell stack, molekul, dan diagram dibuat secara prosedural dengan Three.js di dalam kode ini.
+- Foto mobil asli di galeri berasal dari Wikimedia Commons, disimpan lokal di `public/cars/`, dan dipakai dengan atribusi serta tautan lisensi di setiap kartu. Daftar lengkap fotografer, lisensi, dan sumber ada di `src/data/cars.js`:
+  - Alexander Migl (CC BY-SA 4.0): Toyota bZ4X, BYD Atto 3, Nissan Leaf, Toyota Mirai, Hyundai Nexo
+  - c M 93 (CC BY-SA 3.0 DE): Hyundai Ioniq 5, Toyota Prius, Toyota Innova Zenix Hybrid
+  - Chanokchon, LuvsMG481, Mr.choppers (CC BY-SA 4.0): Wuling Air EV, Volkswagen ID.4, Toyota RAV4 Prime
+  - Alexander-93 (CC BY-SA 4.0): Tesla Model 3
 - Tidak ada logo Toyota yang direproduksi; nama `TOYOTA MIRAI` hanya muncul sebagai teks editorial.
 - Ikon antarmuka: [Lucide](https://lucide.dev/).
 - Font: Barlow Condensed, Instrument Sans, JetBrains Mono melalui `@fontsource`.
