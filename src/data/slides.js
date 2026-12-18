@@ -18,8 +18,26 @@ export const SLIDES = [
     sources: ['Konteks industri: Toyota Motor Corporation — Multi-Pathway Approach (2024–2025).'],
   },
   {
-    id: 'multi-pathway',
+    id: 'tim-penyusun',
     number: '02',
+    navLabel: 'Tim Penyusun',
+    shortTitle: 'TIM PENYUSUN.',
+    cardTitle: 'TIM PENYUSUN.',
+    cardSubtitle: 'Lima anggota kelompok di balik presentasi Beyond Gasoline.',
+    chapter: 'Anggota Kelompok',
+    duration: '0:35',
+    narration:
+      'Sebelum kita mulai, ini adalah tim penyusun presentasi Beyond Gasoline: Tristan Edgina Rakahdewa, Diral Mayendri Pratama, Afzal Andika Fikri, Refa Miftah Sabila, dan Dhika Dearlysyah Zai. Mari kita mulai dari gambaran besar industri otomotif.',
+    notes: [
+      'Slide identitas kelompok: tampilkan lima nama dan NIM anggota di awal presentasi.',
+      'Opsional: sebutkan pembagian tugas secara singkat bila diminta.',
+      'Nama dan NIM ditampilkan sesuai data kelompok yang diberikan.',
+    ],
+    sources: ['Data anggota kelompok — dokumen tugas presentasi.'],
+  },
+  {
+    id: 'multi-pathway',
+    number: '03',
     navLabel: 'Multi-Pathway',
     shortTitle: 'BUT TOYOTA CHOSE ANOTHER PATH.',
     cardTitle: 'BUT TOYOTA CHOSE ANOTHER PATH.',
@@ -41,7 +59,7 @@ export const SLIDES = [
   },
   {
     id: 'why-hydrogen',
-    number: '03',
+    number: '04',
     navLabel: 'Why Hydrogen?',
     shortTitle: 'WHY HYDROGEN?',
     cardTitle: 'WHY HYDROGEN?',
@@ -63,7 +81,7 @@ export const SLIDES = [
   },
   {
     id: 'pem-fuel-cell',
-    number: '04',
+    number: '05',
     navLabel: 'Sains PEM',
     shortTitle: 'BAGAIMANA REAKSI KIMIA DAPAT MENGHASILKAN LISTRIK?',
     cardTitle: 'BAGAIMANA REAKSI KIMIA DAPAT MENGHASILKAN LISTRIK?',
@@ -88,7 +106,7 @@ export const SLIDES = [
   },
   {
     id: 'redoks',
-    number: '05',
+    number: '06',
     navLabel: 'Redoks',
     shortTitle: 'REDOKS: ELEKTRON BERPINDAH.',
     cardTitle: 'REDOKS: ELEKTRON BERPINDAH.',
@@ -110,7 +128,7 @@ export const SLIDES = [
   },
   {
     id: 'sel-elektrokimia',
-    number: '06',
+    number: '07',
     navLabel: 'Sel Elektrokimia',
     shortTitle: 'SATU PRINSIP, DUA ARAH.',
     cardTitle: 'SATU PRINSIP, DUA ARAH.',
@@ -131,7 +149,7 @@ export const SLIDES = [
   },
   {
     id: 'baterai-liion',
-    number: '07',
+    number: '08',
     navLabel: 'Baterai Li-ion',
     shortTitle: 'BATERAI: ENERGI YANG DISIMPAN.',
     cardTitle: 'BATERAI: ENERGI YANG DISIMPAN.',
@@ -152,7 +170,7 @@ export const SLIDES = [
   },
   {
     id: 'elektrolisis',
-    number: '08',
+    number: '09',
     navLabel: 'Elektrolisis',
     shortTitle: 'HIDROGEN BUTUH LISTRIK.',
     cardTitle: 'HIDROGEN BUTUH LISTRIK.',
@@ -175,7 +193,7 @@ export const SLIDES = [
   },
   {
     id: 'efisiensi',
-    number: '09',
+    number: '10',
     navLabel: 'Rantai Efisiensi',
     shortTitle: 'SETIAP KONVERSI MEMOTONG ENERGI.',
     cardTitle: 'SETIAP KONVERSI MEMOTONG ENERGI.',
@@ -198,7 +216,7 @@ export const SLIDES = [
   },
   {
     id: 'empat-tembok',
-    number: '10',
+    number: '11',
     navLabel: 'Empat Tembok',
     shortTitle: 'EMPAT TEMBOK ELEKTROKIMIA.',
     cardTitle: 'EMPAT TEMBOK ELEKTROKIMIA.',
@@ -222,7 +240,7 @@ export const SLIDES = [
   },
   {
     id: 'use-case',
-    number: '11',
+    number: '12',
     navLabel: 'Use Case',
     shortTitle: 'KAPAN HIDROGEN MASUK AKAL?',
     cardTitle: 'KAPAN HIDROGEN MASUK AKAL?',
@@ -245,7 +263,7 @@ export const SLIDES = [
   },
   {
     id: 'vonis',
-    number: '12',
+    number: '13',
     navLabel: 'Vonis & Closing',
     shortTitle: 'HIDROGEN BUKAN PENGGANTI BATERAI. IA PELENGKAP.',
     cardTitle: 'HIDROGEN BUKAN PENGGANTI BATERAI. IA PELENGKAP.',

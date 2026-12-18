@@ -125,7 +125,7 @@ export function Slide05({ reducedMotion }) {
       <div className="s5-left">
         <div className="kicker s5-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>05 / REDOKS</span>
+          <span>06 / REDOKS</span>
         </div>
 
         <h1 id="s5-title" className="s5-title" aria-label="Redoks: elektron berpindah.">

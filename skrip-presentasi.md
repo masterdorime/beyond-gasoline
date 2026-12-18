@@ -1,18 +1,18 @@
 # BEYOND GASOLINE — Skrip Presentasi
 
 **Judul:** Beyond Gasoline — Elektrokimia di Balik Mobil Hidrogen  
-**Total durasi panduan:** ± 11 menit 15 detik (12 slide)  
+**Total durasi panduan:** ± 11 menit 50 detik (13 slide)  
 **Cara pakai:** Tekan `N` di presentasi untuk membuka panel Narasi; skrip lengkap tiap slide juga tampil di sana. Gunakan angka durasi sebagai target, bukan batas kaku. Teks dalam tanda kurung siku adalah arahan panggung, bukan dibacakan.
 
 ## Pembagian Pembicara (opsional, untuk 5 orang)
 
 | Pembicara | Slide | Fokus |
 | --- | --- | --- |
-| Pembicara 1 | 01–03 | Pembuka, strategi Multi-Pathway Toyota, dan pertanyaan "mengapa hidrogen?" |
-| Pembicara 2 | 04–06 | Cara kerja PEM fuel cell, dasar redoks, dan dua arah sel elektrokimia |
-| Pembicara 3 | 07–09 | Baterai Li-ion, elektrolisis air, dan rantai efisiensi |
-| Pembicara 4 | 10–11 | Empat tembok elektrokimia dan kapan hidrogen masuk akal |
-| Pembicara 5 | 12 | Vonis, kesimpulan, dan pembuka tanya jawab |
+| Pembicara 1 | 01–03 | Pembuka, tim penyusun, dan strategi Multi-Pathway Toyota |
+| Pembicara 2 | 04–06 | Pertanyaan "mengapa hidrogen?", cara kerja PEM fuel cell, dan dasar redoks |
+| Pembicara 3 | 07–09 | Sel elektrokimia, baterai Li-ion, dan elektrolisis air |
+| Pembicara 4 | 10–12 | Rantai efisiensi, empat tembok elektrokimia, dan use case |
+| Pembicara 5 | 13 | Vonis, kesimpulan, dan pembuka tanya jawab |
 
 ---
 
@@ -24,7 +24,15 @@ Bagi banyak orang, masa depan transportasi terlihat seperti satu jalur: baterai.
 
 ---
 
-## Slide 02 — BUT TOYOTA CHOSE ANOTHER PATH. (0:50)
+## Slide 02 ? TIM PENYUSUN. (0:35)
+
+Sebelum kita mulai, ini adalah tim penyusun presentasi Beyond Gasoline. Kami lima anggota kelompok: Tristan Edgina Rakahdewa, Diral Mayendri Pratama, Afzal Andika Fikri, Refa Miftah Sabila, dan Dhika Dearlysyah Zai.
+
+Terima kasih atas perhatiannya. Mari kita mulai dari gambaran besar industri otomotif.
+
+---
+
+## Slide 03 — BUT TOYOTA CHOSE ANOTHER PATH. (0:50)
 
 Toyota sebenarnya juga mengembangkan mobil listrik berbasis baterai. BEV seperti bZ4X adalah bagian dari strategi mereka. Namun Toyota memilih pendekatan yang mereka sebut Multi-Pathway: mengembangkan HEV, PHEV, BEV, dan FCEV secara bersamaan.
 
@@ -36,7 +44,7 @@ Di sini kita melihat Toyota Mirai. Di balik bodinya ada tiga tangki hidrogen ber
 
 ---
 
-## Slide 03 — WHY HYDROGEN? (0:45)
+## Slide 04 — WHY HYDROGEN? (0:45)
 
 Mengapa hidrogen? Pertama, pahami bahwa hidrogen adalah pembawa energi, bukan sumber energi primer. Hidrogen menyimpan energi kimia, tetapi untuk mendapatkannya kita perlu energi—misalnya listrik untuk elektrolisis air.
 
@@ -48,7 +56,7 @@ Sekarang, bagaimana reaksi kimia bisa menghasilkan listrik? Mari kita lihat ke d
 
 ---
 
-## Slide 04 — BAGAIMANA REAKSI KIMIA DAPAT MENGHASILKAN LISTRIK? (1:20)
+## Slide 05 — BAGAIMANA REAKSI KIMIA DAPAT MENGHASILKAN LISTRIK? (1:20)
 
 *[Slide PEM fuel cell interaktif. Klik langkah 1–4 atau label anoda, membran, katoda, dan rangkaian sesuai urutan.]*
 
@@ -68,7 +76,7 @@ Inilah elektrokimia: reaksi redoks yang terkendali mengubah energi kimia menjadi
 
 ---
 
-## Slide 05 — REDOKS: ELEKTRON BERPINDAH. (0:55)
+## Slide 06 — REDOKS: ELEKTRON BERPINDAH. (0:55)
 
 *[Animasi logam Zn dalam larutan Cu²⁺ berjalan otomatis; arahkan perhatian ke elektron yang berpindah.]*
 
@@ -80,7 +88,7 @@ Ingat: oksidasi terjadi di anoda, reduksi terjadi di katoda. Elektron tidak mele
 
 ---
 
-## Slide 06 — SATU PRINSIP, DUA ARAH. (1:00)
+## Slide 07 — SATU PRINSIP, DUA ARAH. (1:00)
 
 *[Klik toggle “Sel Galvani / Fuel Cell” lalu “Elektrolisis” untuk memperlihatkan kedua arah.]*
 
@@ -94,7 +102,7 @@ Pada sel galvani, anoda negatif dan katoda positif. Pada sel elektrolisis, anoda
 
 ---
 
-## Slide 07 — BATERAI: ENERGI YANG DISIMPAN. (1:00)
+## Slide 08 — BATERAI: ENERGI YANG DISIMPAN. (1:00)
 
 *[Mode awal: discharge. Setelah menjelaskan discharge, klik toggle ke “Charge”.]*
 
@@ -106,7 +114,7 @@ Saat baterai diisi—mode charge—sumber listrik memaksa proses berbalik. Ion l
 
 ---
 
-## Slide 08 — HIDROGEN BUTUH LISTRIK. (1:05)
+## Slide 09 — HIDROGEN BUTUH LISTRIK. (1:05)
 
 *[Slider tegangan awalnya di sekitar 1,9 V. Geser perlahan ke atas, lalu kembali ke 1,9 V.]*
 
@@ -118,7 +126,7 @@ Karena itu, hidrogen adalah pembawa energi: produksi, kompresi, dan distribusiny
 
 ---
 
-## Slide 09 — SETIAP KONVERSI MEMOTONG ENERGI. (1:00)
+## Slide 10 — SETIAP KONVERSI MEMOTONG ENERGI. (1:00)
 
 *[Tampilkan jalur hidrogen terlebih dahulu. Setelah selesai, klik toggle ke “BEV” untuk membandingkan.]*
 
@@ -130,7 +138,7 @@ Angka-angka ini ilustratif; nilai aktualnya bergantung pada teknologi dan sumber
 
 ---
 
-## Slide 10 — EMPAT TEMBOK ELEKTROKIMIA. (0:55)
+## Slide 11 — EMPAT TEMBOK ELEKTROKIMIA. (0:55)
 
 Kalau hidrogen punya biaya efisiensi, mengapa belum menjadi arus utama? Ada empat tembok. Pertama, katalis. Reaksi reduksi oksigen di katoda berlangsung lambat, sehingga membutuhkan platinum untuk mempercepatnya. Platinum mahal dan pasokannya terbatas.
 
@@ -140,7 +148,7 @@ Keempat, penyimpanan hidrogen. Hidrogen dapat disimpan pada 700 bar atau sebagai
 
 ---
 
-## Slide 11 — KAPAN HIDROGEN MASUK AKAL? (0:55)
+## Slide 12 — KAPAN HIDROGEN MASUK AKAL? (0:55)
 
 *[Klik tiap tab use case: mobil kota, bus & armada, truk jarak jauh.]*
 
@@ -152,7 +160,10 @@ Jadi keputusannya bergantung pada beban, rute, dan infrastruktur—bukan pada la
 
 ---
 
-## Slide 12 — HIDROGEN BUKAN PENGGANTI BATERAI. IA PELENGKAP. (0:45)
+
+---
+
+## Slide 13 — HIDROGEN BUKAN PENGGANTI BATERAI. IA PELENGKAP. (0:45)
 
 Jadi inilah vonisnya. Hidrogen bukan pengganti baterai. Ia pelengkap—pilihan untuk tempat baterai tidak sanggup. BEV dan FCEV sama-sama menggerakkan motor listrik dengan elektrokimia. Bedanya, BEV menyimpan listrik di baterai, sedangkan FCEV membuatnya dari hidrogen di fuel cell.
 
@@ -166,5 +177,5 @@ Tiga hal untuk dibawa pulang: dua elektrokimia, satu motor listrik; hidrogen ada
 
 - **Apakah Toyota menolak EV?** Tidak. Toyota mengembangkan HEV, PHEV, BEV, dan FCEV; bZ4X adalah BEV mereka.
 - **Apakah hidrogen bebas emisi?** Tergantung sumber listrik dan metode produksinya; hidrogen hijau menggunakan listrik terbarukan.
-- **Mengapa efisiensi FCEV lebih rendah?** Karena ada lebih banyak tahap konversi energi: elektrolisis, kompresi/distribusi, fuel cell, lalu motor listrik. Angka di slide 9 adalah ilustrasi, bukan angka universal.
+- **Mengapa efisiensi FCEV lebih rendah?** Karena ada lebih banyak tahap konversi energi: elektrolisis, kompresi/distribusi, fuel cell, lalu motor listrik. Angka di slide 10 adalah ilustrasi, bukan angka universal.
 - **Apakah hidrogen selalu kalah dari baterai?** Tidak. Hidrogen unggul untuk kebutuhan energi tinggi dan pengisian cepat, misalnya truk jarak jauh pada koridor tetap dengan pasokan hidrogen yang memadai.

@@ -17,10 +17,12 @@ import { Slide08 } from './components/slides/Slide08.jsx';
 import { Slide09 } from './components/slides/Slide09.jsx';
 import { Slide10 } from './components/slides/Slide10.jsx';
 import { Slide11 } from './components/slides/Slide11.jsx';
+import { SlideTeam } from './components/slides/SlideTeam.jsx';
 import { Slide12 } from './components/slides/Slide12.jsx';
 
 const SLIDE_COMPONENTS = [
   Slide01,
+  SlideTeam,
   Slide02,
   Slide03,
   Slide04,
@@ -34,7 +36,7 @@ const SLIDE_COMPONENTS = [
   Slide12,
 ];
 
-const OPENING_COUNT = 4;
+const OPENING_COUNT = 5;
 
 export default function App() {
   const [index, setIndex] = useState(0);

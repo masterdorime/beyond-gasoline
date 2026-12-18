@@ -2,6 +2,7 @@ import {
   CarFront,
   ChevronLeft,
   ChevronRight,
+  Download,
   FileText,
   LayoutGrid,
   Maximize2,
@@ -30,6 +31,15 @@ export function TopBar({ index, total, label = 'OPENING SEQUENCE', onGallery }) 
         <span className="topbar-gallery-count">{total}</span>
       </button>
       <div className="topbar-meta">
+        <a
+          className="topbar-pdf"
+          href={`${import.meta.env.BASE_URL}beyond-gasoline-slides.pdf`}
+          download="Beyond-Gasoline-Slides.pdf"
+          title="Unduh slide presentasi dalam format PDF"
+        >
+          <Download size="1.02em" strokeWidth={1.7} aria-hidden="true" />
+          <span>PDF</span>
+        </a>
         <span className="topbar-label">{label}</span>
         <span className="topbar-count">
           {String(index + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}

@@ -105,7 +105,7 @@ export function Slide03({ reducedMotion }) {
       <div className="s3-copy">
         <div className="kicker s3-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>03 / ENERGY CARRIER</span>
+          <span>04 / ENERGY CARRIER</span>
         </div>
 
         <h1 id="s3-title" className="s3-title" aria-label="Why hydrogen?">

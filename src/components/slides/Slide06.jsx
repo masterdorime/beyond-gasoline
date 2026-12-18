@@ -69,7 +69,7 @@ export function Slide06({ reducedMotion }) {
       <div className="s6-left">
         <div className="kicker s6-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>06 / SEL ELEKTROKIMIA</span>
+          <span>07 / SEL ELEKTROKIMIA</span>
         </div>
 
         <h1 id="s6-title" className="s6-title" aria-label="Satu prinsip, dua arah.">

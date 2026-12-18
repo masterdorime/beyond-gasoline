@@ -108,7 +108,7 @@ export function Slide02({ reducedMotion }) {
       <div className="s2-copy">
         <div className="kicker s2-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>02 / MULTI-PATHWAY</span>
+          <span>03 / MULTI-PATHWAY</span>
         </div>
 
         <h1 id="s2-title" className="s2-title" aria-label="But Toyota chose another path.">

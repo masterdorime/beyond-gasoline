@@ -62,7 +62,7 @@ export function Slide08({ reducedMotion }) {
       <div className="s8-left">
         <div className="kicker s8-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>08 / ELEKTROLISIS</span>
+          <span>09 / ELEKTROLISIS</span>
         </div>
 
         <h1 id="s8-title" className="s8-title" aria-label="Hidrogen butuh listrik.">

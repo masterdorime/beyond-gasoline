@@ -72,7 +72,7 @@ export function Slide10({ reducedMotion }) {
       <div className="s10-left">
         <div className="kicker s10-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>10 / EMPAT TEMBOK</span>
+          <span>11 / EMPAT TEMBOK</span>
         </div>
 
         <h1 id="s10-title" className="s10-title" aria-label="Empat tembok elektrokimia.">

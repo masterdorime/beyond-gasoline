@@ -1,7 +1,7 @@
 import { X } from 'lucide-react';
 
-function ThumbContent({ index }) {
-  if (index === 0) {
+function ThumbContent({ slideId }) {
+  if (slideId === 'electric-race') {
     return (
       <div className="ov-art ov-art--1">
         <span className="ov-art-line" />
@@ -11,7 +11,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 1) {
+  if (slideId === 'multi-pathway') {
     return (
       <div className="ov-art ov-art--2">
         {['HEV', 'PHEV', 'BEV', 'FCEV'].map((code) => (
@@ -22,7 +22,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 2) {
+  if (slideId === 'why-hydrogen') {
     return (
       <div className="ov-art ov-art--3">
         <span>H₂</span>
@@ -35,7 +35,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 3) {
+  if (slideId === 'pem-fuel-cell') {
     return (
       <div className="ov-art ov-art--4">
         <span>H₂ → 2H⁺ + 2e⁻</span>
@@ -44,7 +44,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 4) {
+  if (slideId === 'redoks') {
     return (
       <div className="ov-art ov-art--4">
         <span>Zn → Zn²⁺ + 2e⁻</span>
@@ -53,7 +53,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 5) {
+  if (slideId === 'sel-elektrokimia') {
     return (
       <div className="ov-art ov-art--4">
         <span>KIMIA → LISTRIK</span>
@@ -62,7 +62,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 6) {
+  if (slideId === 'baterai-liion') {
     return (
       <div className="ov-art ov-art--3">
         <span>Li⁺</span>
@@ -73,7 +73,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 7) {
+  if (slideId === 'elektrolisis') {
     return (
       <div className="ov-art ov-art--4">
         <span>2H₂O → 2H₂ + O₂</span>
@@ -82,7 +82,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 8) {
+  if (slideId === 'efisiensi') {
     return (
       <div className="ov-art ov-art--3">
         <span>100</span>
@@ -97,7 +97,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 9) {
+  if (slideId === 'empat-tembok') {
     return (
       <div className="ov-art ov-art--2">
         {['Pt', 'H₂O', 'UMUR', '700 bar'].map((code, chipIndex) => (
@@ -108,7 +108,7 @@ function ThumbContent({ index }) {
       </div>
     );
   }
-  if (index === 10) {
+  if (slideId === 'use-case') {
     return (
       <div className="ov-art ov-art--2">
         {['MOBIL KOTA', 'BUS', 'TRUK'].map((code) => (
@@ -116,6 +116,15 @@ function ThumbContent({ index }) {
             {code}
           </span>
         ))}
+      </div>
+    );
+  }
+  if (slideId === 'tim-penyusun') {
+    return (
+      <div className="ov-art ov-art--4 ov-art--team">
+        <span>5 ANGGOTA KELOMPOK</span>
+        <span>NAMA · NIM</span>
+        <span className="ov-art-overall">TIM PENYUSUN.</span>
       </div>
     );
   }
@@ -143,12 +152,14 @@ export function Overview({ slides, currentIndex, onSelect, onClose }) {
           <div>
             <div className="kicker">
               <span className="kicker-mark" aria-hidden="true" />
-              <span>{slides.length > 4 ? 'IKHTISAR / 12 SLIDE' : 'IKHTISAR / OPENING SEQUENCE'}</span>
+              <span>{slides.length > 4 ? `IKHTISAR / ${slides.length} SLIDE` : 'IKHTISAR / OPENING SEQUENCE'}</span>
             </div>
             <h2 id="overview-title">
-              {slides.length > 4
-                ? 'Dua belas slide. Dari EV ke elektrokimia.'
-                : 'Empat slide. Satu taruhan elektrokimia.'}
+              {slides.length > 12
+                ? 'Tiga belas slide. Dari EV ke elektrokimia.'
+                : slides.length > 4
+                  ? 'Dua belas slide. Dari EV ke elektrokimia.'
+                  : 'Empat slide. Satu taruhan elektrokimia.'}
             </h2>
           </div>
           <button type="button" className="overview-close" onClick={onClose} aria-label="Tutup ikhtisar" autoFocus>
@@ -172,7 +183,7 @@ export function Overview({ slides, currentIndex, onSelect, onClose }) {
                   <span>{slide.number}</span>
                   <span>{slide.navLabel.toUpperCase()}</span>
                 </div>
-                <ThumbContent index={index} />
+                <ThumbContent slideId={slide.id} />
               </div>
               <div className="overview-card-body">
                 <span className="overview-card-index">

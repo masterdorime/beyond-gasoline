@@ -96,7 +96,7 @@ export function Slide11({ reducedMotion }) {
       <div className="s11-left">
         <div className="kicker s11-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>11 / USE CASE</span>
+          <span>12 / USE CASE</span>
         </div>
 
         <h1 id="s11-title" className="s11-title" aria-label="Kapan hidrogen masuk akal?">

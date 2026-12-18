@@ -89,7 +89,7 @@ export function Slide07({ reducedMotion }) {
       <div className="s7-copy">
         <div className="kicker s7-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>07 / BATERAI LI-ION</span>
+          <span>08 / BATERAI LI-ION</span>
         </div>
 
         <h1 id="s7-title" className="s7-title" aria-label="Baterai: energi yang disimpan.">

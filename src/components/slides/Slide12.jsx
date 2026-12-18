@@ -62,7 +62,7 @@ export function Slide12({ reducedMotion }) {
       <div className="s12-left">
         <div className="kicker s12-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>12 / VONIS</span>
+          <span>13 / VONIS</span>
         </div>
 
         <h1 id="s12-title" className="s12-title" aria-label="Hidrogen bukan pengganti baterai. Ia pelengkap.">

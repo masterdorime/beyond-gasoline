@@ -57,6 +57,10 @@ export const PRESENTER_SCRIPTS = {
     'Untuk bus dan armada dengan depot terpusat, pilihannya bisa BEV atau FCEV, tergantung rute, waktu operasi, dan ketersediaan energi di depot. Sedangkan untuk truk jarak jauh, hidrogen menawarkan energi per kilogram yang tinggi dan pengisian beberapa menit—dua hal yang sulit disaingi baterai. Tetapi itu bukan jaminan menang. Harga hidrogen dan infrastruktur harus kompetitif, dan hidrogen paling masuk akal di koridor tetap dengan volume tinggi.',
     'Jadi keputusannya bergantung pada beban, rute, dan infrastruktur—bukan pada label teknologi.',
   ],
+  'tim-penyusun': [
+    'Sebelum kita mulai, ini adalah tim penyusun presentasi Beyond Gasoline. Kami lima anggota kelompok: Tristan Edgina Rakahdewa, Diral Mayendri Pratama, Afzal Andika Fikri, Refa Miftah Sabila, dan Dhika Dearlysyah Zai.',
+    'Terima kasih atas perhatiannya. Mari kita mulai dari gambaran besar industri otomotif.',
+  ],
   vonis: [
     'Jadi inilah vonisnya. Hidrogen bukan pengganti baterai. Ia pelengkap—pilihan untuk tempat baterai tidak sanggup. BEV dan FCEV sama-sama menggerakkan motor listrik dengan elektrokimia. Bedanya, BEV menyimpan listrik di baterai, sedangkan FCEV membuatnya dari hidrogen di fuel cell.',
     'Hidrogen adalah pembawa energi, dan setiap konversi memotong efisiensi, jadi ia harus menang di tempat yang tepat. Toyota memilih portofolio karena tidak ada satu solusi untuk semua transportasi.',

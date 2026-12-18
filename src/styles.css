@@ -5052,3 +5052,276 @@ button.s4-eq:hover {
     transform: none;
   }
 }
+
+/* ------------------------------------------------------------------ */
+/* Slide 12 — Tim penyusun                                            */
+/* ------------------------------------------------------------------ */
+
+.slide-team {
+  background: #050607;
+}
+
+.team-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(42% 62% at 20% 44%, rgba(239, 27, 44, 0.14) 0%, rgba(239, 27, 44, 0) 68%),
+    linear-gradient(90deg, rgba(5, 6, 7, 0.94) 0%, rgba(5, 6, 7, 0.48) 48%, rgba(5, 6, 7, 0.85) 100%);
+}
+
+.team-beam {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 41.4cqw;
+  width: 1px;
+  opacity: 0.55;
+  background: linear-gradient(180deg, transparent, rgba(239, 27, 44, 0.55) 22%, rgba(239, 27, 44, 0.55) 78%, transparent);
+}
+
+.team-left {
+  position: absolute;
+  left: 5.2cqw;
+  top: 11.5cqh;
+  z-index: 10;
+  width: 33cqw;
+}
+
+.team-title {
+  margin: 1.5cqh 0 0;
+  font-family: var(--display);
+  font-size: 6.4cqw;
+  font-weight: 600;
+  line-height: 0.84;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.team-title-mask {
+  display: block;
+  margin-bottom: -0.035em;
+  padding-bottom: 0.035em;
+  overflow: hidden;
+}
+
+.team-title-line {
+  display: block;
+  will-change: transform;
+}
+
+.team-accent {
+  color: var(--red);
+}
+
+.team-lead {
+  max-width: 26.5cqw;
+  margin: 2.4cqh 0 0;
+  font-family: var(--sans);
+  font-size: 1.02cqw;
+  line-height: 1.5;
+  color: var(--text-body);
+}
+
+.team-lead em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.team-rule {
+  width: 100%;
+  height: 1px;
+  margin-top: 3cqh;
+  background: var(--line-strong);
+}
+
+.team-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.7cqw;
+  margin-top: 1.6cqh;
+  font-family: var(--mono);
+  font-size: 0.52cqw;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.team-meta strong {
+  margin-right: 0.35cqw;
+  font-weight: 500;
+  color: var(--red);
+}
+
+.team-right {
+  position: absolute;
+  left: 46cqw;
+  right: 5.2cqw;
+  top: 14cqh;
+  bottom: 11.5cqh;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-list-head {
+  display: grid;
+  grid-template-columns: 2.6cqw minmax(0, 1fr) auto;
+  gap: 1.2cqw;
+  padding-bottom: 1.2cqh;
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--mono);
+  font-size: 0.52cqw;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+.team-list-head span:last-child {
+  text-align: right;
+}
+
+.team-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-row {
+  display: grid;
+  grid-template-columns: 2.6cqw minmax(0, 1fr) auto;
+  gap: 1.2cqw;
+  align-items: center;
+  padding: 2.25cqh 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.team-num {
+  font-family: var(--display);
+  font-size: 1.85cqw;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--red);
+}
+
+.team-name {
+  font-family: var(--display);
+  font-size: 2.2cqw;
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: 0.006em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.team-nim {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.5cqw;
+  font-family: var(--mono);
+  font-size: 0.78cqw;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.team-nim-label {
+  font-size: 0.46cqw;
+  letter-spacing: 0.12em;
+  color: var(--dim);
+}
+
+/* ------------------------------------------------------------------ */
+/* Topbar PDF download + 13-slide overview                            */
+/* ------------------------------------------------------------------ */
+
+.topbar-pdf {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35cqw;
+  padding: 0.36cqh 0.55cqw;
+  border: 1px solid var(--line);
+  background: rgba(8, 10, 12, 0.55);
+  font-family: var(--mono);
+  font-size: 0.52cqw;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.topbar-pdf svg {
+  color: var(--red);
+}
+
+.topbar-pdf:hover {
+  border-color: var(--red);
+  background: rgba(239, 27, 44, 0.14);
+}
+
+.overview-grid[data-count="13"] {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.7cqw;
+}
+
+.overview-grid[data-count="13"] .overview-thumb {
+  aspect-ratio: 16 / 9.7;
+  padding: 0.82cqh 0.5cqw;
+}
+
+.overview-grid[data-count="13"] .overview-thumb-top {
+  font-size: 0.36cqw;
+  letter-spacing: 0.04em;
+}
+
+.overview-grid[data-count="13"] .overview-card-body {
+  padding: 0.8cqh 0.55cqw 0.9cqh;
+}
+
+.overview-grid[data-count="13"] .overview-card-index {
+  font-size: 0.35cqw;
+  letter-spacing: 0.03em;
+}
+
+.overview-grid[data-count="13"] .overview-card-body h3 {
+  display: -webkit-box;
+  margin-top: 0.55cqh;
+  overflow: hidden;
+  font-size: 0.9cqw;
+  line-height: 0.98;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.overview-grid[data-count="13"] .overview-card-body p {
+  margin-top: 0.5cqh;
+  font-size: 0.48cqw;
+  line-height: 1.35;
+  -webkit-line-clamp: 2;
+}
+
+.overview-grid[data-count="13"] .ov-art--4 {
+  gap: 0.34cqh;
+  font-size: 0.4cqw;
+}
+
+.overview-grid[data-count="13"] .ov-art--3 {
+  gap: 0.18cqw;
+  font-size: 0.4cqw;
+}
+
+.overview-grid[data-count="13"] .ov-powertrain {
+  padding: 0.3cqh 0.28cqw;
+  font-size: 0.38cqw;
+}
+
+.overview-grid[data-count="13"] .ov-art-tag {
+  padding: 0.25cqh 0.28cqw;
+  font-size: 0.4cqw;
+}

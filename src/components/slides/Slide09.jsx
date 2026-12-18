@@ -75,7 +75,7 @@ export function Slide09({ reducedMotion }) {
       <div className="s9-left">
         <div className="kicker s9-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>09 / EFISIENSI</span>
+          <span>10 / EFISIENSI</span>
         </div>
 
         <h1 id="s9-title" className="s9-title" aria-label="Setiap konversi memotong energi.">

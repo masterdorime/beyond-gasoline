@@ -188,7 +188,7 @@ export function Slide04({ reducedMotion }) {
       <div className="s4-head">
         <div className="kicker s4-kicker">
           <span className="kicker-mark" aria-hidden="true" />
-          <span>04 / THE SCIENCE · PEM FUEL CELL</span>
+          <span>05 / THE SCIENCE · PEM FUEL CELL</span>
         </div>
         <h1 id="s4-title" className="s4-headline" aria-label="Bagaimana reaksi kimia dapat menghasilkan listrik?">
           <span className="s4-headline-mask">
